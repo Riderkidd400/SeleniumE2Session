@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [sampleSuite]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="moduleoneTest(failed)">
+    <groups>
+      <run>
+        <exclude name="SmokeTest"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="SeleniumE2.radiobutton">
+        <methods>
+          <include name="setup"/>
+          <include name="DropDown"/>
+          <include name="Test2_checkbox"/>
+        </methods>
+      </class> <!-- SeleniumE2.radiobutton -->
+      <class name="SeleniumE2.MouseActions">
+        <methods>
+          <include name="setup"/>
+          <include name="MouseActions"/>
+        </methods>
+      </class> <!-- SeleniumE2.MouseActions -->
+      <class name="SeleniumE2.Alert">
+        <methods>
+          <include name="AlertsTesting"/>
+        </methods>
+      </class> <!-- SeleniumE2.Alert -->
+    </classes>
+  </test> <!-- moduleoneTest(failed) -->
+</suite> <!-- Failed suite [sampleSuite] -->

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="sampleSuite">
+	
+<parameter name="browser" value="chrome">>
+	
+  <test thread-count="5" name="moduleoneTest">
+	  
+	  <groups>
+		  
+		  <define name = "Test1">
+			  
+			  <include name = "SmokeTest"></include>
+			   <include name = "SanityTest"></include>
+		  
+		  </define>
+		  
+		   <define name = "Test2">
+			  
+			  <include name = "RegressionTest"></include>
+			   		  
+		  </define>
+		
+		  
+		 <run>
+			 
+			  <include name = "Test2"></include>
+			
+		 </run>
+		 
+	 </groups>
+	 
+	 <classes>
+     <class name="SeleniumE2.FileUpload"/>
+     <class name="SeleniumE2.Alert"/>
+     <class name="SeleniumE2.Autocomplete"/>
+     <class name="SeleniumE2.MouseActions"/>
+     
+    </classes>
+    
+  </test> <!-- moduleoneTest -->
+  
+  </parameter>
+  
+  
+</suite> <!-- sampleSuite -->
